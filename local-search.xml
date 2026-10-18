@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>JAVA</title>
+    <link href="/2026/10/15/JAVA/"/>
+    <url>/2026/10/15/JAVA/</url>
+    
+    <content type="html"><![CDATA[<h2 id="第一天"><a href="#第一天" class="headerlink" title="第一天"></a>第一天</h2><p>程序是计算机执行某些操作或解决某个问题而编写的一系列有序指令的集合<br>95年是JAVA第一个版本，JAVA之父是高斯林</p><h3 id="JAVA重要特点"><a href="#JAVA重要特点" class="headerlink" title="JAVA重要特点"></a>JAVA重要特点</h3><ol><li>JAVA是面向对象编程的 Object-Oriented Programming</li><li>JAVA语言是健壮的（强类型）</li><li>JAVA语言是跨平台性的（一个编译好的.class文件可以在多个操作系统上运行）</li><li>JAVA语言是解释型的（编译后的代码，不能直接被机器执行，需要解释器来执行）</li></ol><h3 id="JDK介绍"><a href="#JDK介绍" class="headerlink" title="JDK介绍"></a>JDK介绍</h3><ol><li>JDK(Java Development Kit) &#x3D; JRE + java的开发工具（java javac javadoc javap等）</li><li>JRE(Java Runtime Environment) &#x3D; JVM + java的核心类库</li></ol><h3 id="快速入门"><a href="#快速入门" class="headerlink" title="快速入门"></a>快速入门</h3><ul><li>控制台的编码要与文件编码吻合时才能编译成功<br><strong>PS</strong>:javac 编译时，需要的是“源文件的实际编码”和“javac 读取源文件时使用的编码”一致，而不是和控制台编码一致</li><li>.java文件是源文件 .class文件是字节码文件</li></ul><h3 id="开发细节"><a href="#开发细节" class="headerlink" title="开发细节"></a>开发细节</h3><ol><li>Java源文件以.java 为扩展名。源文件的基本组成部分是类</li><li>Java应用程序的执行入口是main()方法</li><li>Java语言严格区分大小写</li><li>一个源文件最多只有一个public类。其他类的个数不限</li><li>也可以将main方法写在非public类中，然后指定运行非public类，这样入口方法就是非public类的main方法</li></ol><h3 id="转义字符"><a href="#转义字符" class="headerlink" title="转义字符"></a>转义字符</h3><ul><li>\t  一个制表位，实现对齐的功能</li><li>\n  换行符</li><li>\\  一个\</li><li>\&quot;  一个”</li><li>\&#39;  一个’</li><li>\r  回车</li></ul><h3 id="常见错误"><a href="#常见错误" class="headerlink" title="常见错误"></a>常见错误</h3><p>错误类型分为语法错误，业务错误和环境错误</p><h3 id="注释（comment）"><a href="#注释（comment）" class="headerlink" title="注释（comment）"></a>注释（comment）</h3><ol><li>单行注释<br>&#x2F;&#x2F; 这是一个单行注释</li><li>多行注释<br>&#x2F;**&#x2F; 这个用于多行注释</li><li>文档注释<br>文档注释的注释内容可以被JDK提供的工具javadoc所解析，生成一套以网页文件形式体现的该程序的说明文档，一般写在类、接口、方法、构造方法、字段等声明的前面<br>类注释写在 public class Student 上面；方法注释写在方法声明上面。文档注释必须紧贴声明，否则 javadoc 可能不会把它关联到该类或方法</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs bash">/**<br> * 学生类，表示学生信息。<br> */<br>public class Student &#123;<br><br>    /**<br>     * 计算总分。<br>     * @param scores 各科成绩<br>     * @<span class="hljs-built_in">return</span> 总分<br>     */<br>    public int <span class="hljs-built_in">sum</span>(int[] scores) &#123;<br>        <span class="hljs-built_in">return</span> 0;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="JAVA代码规范"><a href="#JAVA代码规范" class="headerlink" title="JAVA代码规范"></a>JAVA代码规范</h3><p>源文件使用utf-8编码</p><h2 id="第二天-变量"><a href="#第二天-变量" class="headerlink" title="第二天(变量)"></a>第二天(变量)</h2><ol><li>变量表示内存中的一个存储区域，不同类型的变量占用的空间大小不同</li><li>变量必须先声明，后使用</li><li>该存储区域的数据可以在同一类型范围内不断变化</li><li>变量在同一个作用域（scope）内不能重名</li><li>变量有三个基本要素：类型、名称、值</li></ol><h3 id="JAVA数据类型"><a href="#JAVA数据类型" class="headerlink" title="JAVA数据类型"></a>JAVA数据类型</h3><ul><li>基本数据类型<ul><li>数值型<ul><li>整型<ul><li>byte 1字节</li><li>short 2字节</li><li>int 4字节</li><li>long 8字节</li></ul></li><li>浮点型<ul><li>float 4字节</li><li>double 8字节</li></ul></li></ul></li><li>字符型<ul><li>char 2字节</li></ul></li><li>布尔型<ul><li>boolean 1字节</li></ul></li></ul></li><li>引用数据类型</li></ul><h3 id="整型细节"><a href="#整型细节" class="headerlink" title="整型细节"></a>整型细节</h3><ol><li>JAVA各整数类型有固定的范围和字段长度，不受具体OS的影响，以保证JAVA程序的可移植性</li><li>JAVA的整型常量（具体值）默认为int型，声明long型常量须后加’l’或’L’</li></ol><h3 id="浮点型"><a href="#浮点型" class="headerlink" title="浮点型"></a>浮点型</h3><ol><li>浮点数 &#x3D; 符号位 + 指数位 + 尾数位</li><li>尾数部分可能丢失，造成精度损失（小数都是近似值）</li><li>JAVA浮点型也有固定的范围和字段长度，不受具体OS影响</li><li>JAVA的浮点型常量是double型，声明float型常量须后加’f’或’F’</li></ol><h3 id="字符型"><a href="#字符型" class="headerlink" title="字符型"></a>字符型</h3><ol><li>字符常量是用单引号括起来的单个字符</li><li>Java中允许使用转义字符’&#39;来将其后的字符转变为特殊字符型常量，如制表符和换行符</li><li>在Java中，char本质上是一个整数</li></ol><h3 id="编码"><a href="#编码" class="headerlink" title="编码"></a>编码</h3><ol><li>ASCII码使用一个字节，但最前面的1位统一规定为0，即一共规定了128个字符</li><li>Unicode 收录了现代和许多历史文字系统、标点、数字、数学符号、技术符号、货币符号、表情符号等。绝大多数日常文本字符都能在 Unicode 中找到对应码点。<ul><li>Unicode中一个字母和一个汉字都占两个字节，浪费空间</li><li>Unicode码兼容ASCII码</li></ul></li><li>UTF-8 是互联网上使用最广的一种unicode的实现方式</li></ol><h3 id="布尔类型"><a href="#布尔类型" class="headerlink" title="布尔类型"></a>布尔类型</h3><p>不可以用0或非零的整数替代flase和true，这点和C不同</p><h3 id="基本数据类型转换"><a href="#基本数据类型转换" class="headerlink" title="基本数据类型转换"></a>基本数据类型转换</h3><ol><li>当java程序在进行赋值或者运算时，精度小的类型自动转换为精度大的数据类型，这个就是自动类型转换<ul><li>char &#x3D;&gt; int &#x3D;&gt; long &#x3D;&gt; float &#x3D;&gt; double</li><li>byte &#x3D;&gt; short &#x3D;&gt; int &#x3D;&gt; long &#x3D;&gt; float &#x3D;&gt; double</li></ul></li><li>有多种类型的数据进行混合计算时，系统首先自动将所有数据转换成容量最大的数据类型，然后再进行计算</li><li>将精度大的数据类型赋值给精度小的数据类型后会报错，反之会进行自动类型转换</li><li>（byte,short）和char之间不会进行类型转换</li><li>byte short char三者进行计算时会自动转换成int</li><li>boolean不参与转换</li><li></li></ol>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>使用WSL学习Vue3</title>
+    <link href="/2026/09/30/%E4%BD%BF%E7%94%A8WSL%E5%AD%A6%E4%B9%A0Vue3/"/>
+    <url>/2026/09/30/%E4%BD%BF%E7%94%A8WSL%E5%AD%A6%E4%B9%A0Vue3/</url>
+    
+    <content type="html"><![CDATA[<h2 id="安装Node-js"><a href="#安装Node-js" class="headerlink" title="安装Node.js"></a>安装Node.js</h2><ol><li>安装nvm</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash<br></code></pre></td></tr></table></figure><p>用curl在URL上获取脚本内容，再将标准输出的内容通过管道作为bash的输入来执行命令<br>2. 让配置生效（也可以重启终端使配置生效）</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-built_in">source</span> ~/.bashrc<br></code></pre></td></tr></table></figure><ol start="3"><li>安装Node.js LTS</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">nvm install --lts<br></code></pre></td></tr></table></figure><ol start="4"><li>设置默认Node版本</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">nvm <span class="hljs-built_in">alias</span> default node<br></code></pre></td></tr></table></figure><h2 id="使用-create-vue-创建vue3项目"><a href="#使用-create-vue-创建vue3项目" class="headerlink" title="使用 create-vue 创建vue3项目"></a>使用 create-vue 创建vue3项目</h2><ol><li>在任意目录下输入<code>cd</code>或<code>cd ~</code>回到当前用户的主目录</li><li>用mkdir创建存放vue项目的目录并进入该目录</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-built_in">mkdir</span> vue-practice<br><span class="hljs-built_in">cd</span> vue-practice<br></code></pre></td></tr></table></figure><ol start="3"><li>用以下命令创建新的Vue3项目</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">npm create vue@latest<br></code></pre></td></tr></table></figure><ol start="4"><li>项目配置选项<ol><li>项目名字自己取</li><li>可以先不用TypeScript</li><li>选择Router Pinia Linter Prettier</li><li>选择实验特性这一步直接按enter跳过</li><li>跳过示例代码选no</li></ol></li><li>按照终端里的提示依次输入下面的命令就完成第一个vue3项目的创建了</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-built_in">cd</span> 项目名<br>npm install<br>npm run format<br>npm run dev<br></code></pre></td></tr></table></figure><h2 id="在vscode中安装推荐的拓展"><a href="#在vscode中安装推荐的拓展" class="headerlink" title="在vscode中安装推荐的拓展"></a>在vscode中安装推荐的拓展</h2><p>我直接给出拓展的标识符，只需将标识符输入到搜索框中即可找到唯一对应的插件</p><ol><li>vue.volar</li><li>dbaeumer.vscode-eslint</li><li>esbenp.prettier-vscode</li><li>formulahendry.auto-rename-tag</li><li>christian-kohler.path-intellisense</li></ol><h2 id="Vue基础语法"><a href="#Vue基础语法" class="headerlink" title="Vue基础语法"></a>Vue基础语法</h2><h3 id="文本插值"><a href="#文本插值" class="headerlink" title="文本插值"></a>文本插值</h3><p>文本插值用<code>&#123;&#123; &#125;&#125;</code>，可以把 script 块内的值插入到 template 块中</p><h3 id="属性绑定"><a href="#属性绑定" class="headerlink" title="属性绑定"></a>属性绑定</h3><p>绑定 HTML 属性时用<code>v-bind</code>，例如：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">&lt;div v-bind:<span class="hljs-built_in">id</span>=<span class="hljs-string">&quot;dynamicId&quot;</span>&gt;&lt;/div&gt;<br></code></pre></td></tr></table></figure><p>vue 提供了去掉 v-bind 的简写：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">&lt;div :<span class="hljs-built_in">id</span>=<span class="hljs-string">&quot;dynamicId&quot;</span>&gt;&lt;/div&gt;<br></code></pre></td></tr></table></figure><p>如果 attribute 的名称与绑定的 JavaScript 变量的名称相同，那么可以进一步简化语法，省略 attribute 值</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">&lt;div :<span class="hljs-built_in">id</span>&gt;&lt;/div&gt;<br></code></pre></td></tr></table></figure><h3 id="布尔型属性"><a href="#布尔型属性" class="headerlink" title="布尔型属性"></a>布尔型属性</h3><p>如果是布尔型 attribute 其依据布尔值判断该属性是否存在于该元素中</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">&lt;button :disabled=<span class="hljs-string">&quot;isButtonDisabled&quot;</span>&gt;Button&lt;/button&gt;<br></code></pre></td></tr></table></figure><p>当 isButtonDisabled 为真值或空字符串时， disabled 属性存在， button 点不了，反之亦然</p><h3 id="动态绑定多个值"><a href="#动态绑定多个值" class="headerlink" title="动态绑定多个值"></a>动态绑定多个值</h3><p>如果你有一个包含多个 attribute 的 JavaScript 对象：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash">const objectOfAttrs = &#123;<br>  <span class="hljs-built_in">id</span>: <span class="hljs-string">&#x27;container&#x27;</span>,<br>  class: <span class="hljs-string">&#x27;wrapper&#x27;</span>,<br>  style: <span class="hljs-string">&#x27;background-color:green&#x27;</span><br>&#125;<br></code></pre></td></tr></table></figure><p>那么你可以用不带参数的 v-bind 将多个属性绑定到单个元素上</p><h3 id="JS表达式与函数"><a href="#JS表达式与函数" class="headerlink" title="JS表达式与函数"></a>JS表达式与函数</h3><p>在 Vue 模板内，JavaScript 表达式和函数（的返回值）可以被使用在如下场景上：</p><ul><li>在文本插值中 (双大括号)</li><li>在任何 Vue 指令 (以 v- 开头的特殊 attribute) attribute 的值中</li></ul>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>WebGIS开发</title>
+    <link href="/2026/09/30/WebGIS%E5%BC%80%E5%8F%91/"/>
+    <url>/2026/09/30/WebGIS%E5%BC%80%E5%8F%91/</url>
+    
+    <content type="html"><![CDATA[<h2 id="学习路线"><a href="#学习路线" class="headerlink" title="学习路线"></a>学习路线</h2><ul><li>前端三件套</li><li>Vue</li><li>Openlayers</li><li>Geoserver</li><li>Springboot</li><li>Typescript + Maplibre（现代Web地图开发）</li></ul>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Web开发</title>
+    <link href="/2026/09/26/Web%E5%BC%80%E5%8F%91/"/>
+    <url>/2026/09/26/Web%E5%BC%80%E5%8F%91/</url>
+    
+    <content type="html"><![CDATA[<h2 id="入门"><a href="#入门" class="headerlink" title="入门"></a>入门</h2><ul><li>浏览器是软件，搜索引擎是特殊的网站</li><li>养成文件夹名和文件名使用小写、不带空格、用连字符分隔单词的习惯</li><li>在linux中，以 . 开头的文件&#x2F;目录被认为是隐藏文件</li><li>命令行（可以通过 <code>某个命令 --help</code> 查看命令详情）<ul><li>mkdir 在当前目录下新建一个目录</li><li>rmdir 删除目录内容为空的指定目录</li><li>touch 在当前目录下新建一个空文件</li><li>mv 将文件从一个位置移动到另一个位置，一般情况下是在重命名文件</li><li>cp 将文件的副本复制到所选的位置</li><li>rm 删除指定文件（无法通过回收站撤销）</li><li>wc word count “wc 文件名” &#x3D;&gt; 查询该文件内容的行数，单词数，字节数</li></ul></li><li>注释<ul><li>html中用 <code>&lt;!----&gt;</code> 进行注释</li><li>css中用 <code>/**/</code> 进行注释</li><li>js中用<code>/**/</code>进行多行注释，用<code>//</code>进行单行注释</li></ul></li><li>浏览器会按照代码在文件中的顺序进行读取，所以script元素一般放在<code>&lt;/body&gt;</code>前面</li></ul><h2 id="核心"><a href="#核心" class="headerlink" title="核心"></a>核心</h2><h3 id="JS部分"><a href="#JS部分" class="headerlink" title="JS部分"></a>JS部分</h3><ul><li>ternary operator : a &#x3D; bollean ? b : c 布尔值为真取b</li><li>AND operator : a &#x3D; b &amp;&amp; c b为假取b</li><li>default operato : a &#x3D; b || c b为真取b</li><li>变量命名不能以数字开头，不能用除$,_以外的特殊符号</li></ul><h2 id="扩展"><a href="#扩展" class="headerlink" title="扩展"></a>扩展</h2>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Hexo</title>
+    <link href="/2026/09/25/Hexo/"/>
+    <url>/2026/09/25/Hexo/</url>
+    
+    <content type="html"><![CDATA[<h2 id="安装环境"><a href="#安装环境" class="headerlink" title="安装环境"></a>安装环境</h2><ul><li>安装Node.js</li><li>安装Git</li></ul><h2 id="安装Hexo"><a href="#安装Hexo" class="headerlink" title="安装Hexo"></a>安装Hexo</h2><ol><li>打开Powershell</li><li>输入 npm install -g hexo-cli</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ npm install -g hexo-cli<br></code></pre></td></tr></table></figure><ol start="3"><li>创建一个用于存放博客文件的文件夹</li><li>在文件夹中右键并选择“Git bash here”，输入 hexo init “项目名”（可选）<br> ps:如果你输入项目名（如hexo init my-blog）就会在当前目录下新建一个文件夹，不输入项目名就直接在该目录下初始化博客站点</li><li>在初始化站点的目录下输入 npm install安装相关依赖<br> ps：一般在hexo init命令之后就可以进入博客网页了（见第六步），只有在目录下缺少依赖时才需要执行npm install</li><li>在当前目录下执行 hexo server，接着就可以在本机的4000端口看到hexo博客网页</li></ol><h2 id="熟悉hexo命令行操作"><a href="#熟悉hexo命令行操作" class="headerlink" title="熟悉hexo命令行操作"></a>熟悉hexo命令行操作</h2><ul><li>hexo new a<br>  在_posts文件夹下创建一个a.md</li><li>hexo new draft a<br>  在source文件夹下创建一个drafts文件夹，并在该文件夹内创建一个a.md</li></ul>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Docker</title>
+    <link href="/2026/09/22/Docker/"/>
+    <url>/2026/09/22/Docker/</url>
+    
+    <content type="html"><![CDATA[]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>RSSHub</title>
+    <link href="/2026/09/22/RSSHub/"/>
+    <url>/2026/09/22/RSSHub/</url>
+    
+    <content type="html"><![CDATA[<h2 id="Docker-Compose-部署-RSSHub"><a href="#Docker-Compose-部署-RSSHub" class="headerlink" title="Docker Compose 部署 RSSHub"></a>Docker Compose 部署 RSSHub</h2><h3 id="创建一个文件夹存放RSSHub"><a href="#创建一个文件夹存放RSSHub" class="headerlink" title="创建一个文件夹存放RSSHub"></a>创建一个文件夹存放RSSHub</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ <span class="hljs-built_in">cd</span> F:\<br>$ <span class="hljs-built_in">mkdir</span> RSSHub<br></code></pre></td></tr></table></figure><h3 id="在根目录下下载docker-compose-yml"><a href="#在根目录下下载docker-compose-yml" class="headerlink" title="在根目录下下载docker-compose.yml"></a>在根目录下下载docker-compose.yml</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ <span class="hljs-built_in">cd</span> RSSHub<br>$ Invoke-WebRequest https://raw.githubusercontent.com/DIYgod/RSSHub/master/docker-compose.yml -OutFile docker-compose.yml<br></code></pre></td></tr></table></figure><h3 id="执行Docker-Compose"><a href="#执行Docker-Compose" class="headerlink" title="执行Docker Compose"></a>执行Docker Compose</h3><p>确认Docker Engine在后台运行的情况下执行下列命令</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ docker compose up -d<br></code></pre></td></tr></table></figure><p>等待镜像拉取与容器创建等步骤后就可以进入本机的<a href="http://localhost:1200/">http://localhost:1200/</a> 查看RSS的运行状况了</p><h2 id="开发RSS路由"><a href="#开发RSS路由" class="headerlink" title="开发RSS路由"></a>开发RSS路由</h2>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>卸载应用</title>
+    <link href="/2026/09/20/%E5%8D%B8%E8%BD%BD%E5%BA%94%E7%94%A8/"/>
+    <url>/2026/09/20/%E5%8D%B8%E8%BD%BD%E5%BA%94%E7%94%A8/</url>
+    
+    <content type="html"><![CDATA[<h1 id="Win-I"><a href="#Win-I" class="headerlink" title="Win + I"></a>Win + I</h1><p>直接在设置 &gt; 应用 &gt; 安装的应用界面卸载</p><h1 id="Win-R-appwiz-cpl"><a href="#Win-R-appwiz-cpl" class="headerlink" title="Win + R + appwiz.cpl"></a>Win + R + appwiz.cpl</h1><p>在控制面板 &gt; 程序 &gt; 程序和功能界面卸载</p>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Hello World</title>
+    <link href="/2026/09/19/hello-world/"/>
+    <url>/2026/09/19/hello-world/</url>
+    
+    <content type="html"><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p><h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo new <span class="hljs-string">&quot;My New Post&quot;</span><br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo server<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p><h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo generate<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p><h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo deploy<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>My first blog for markdown test</title>
+    <link href="/2026/09/19/My%20first%20blog%20for%20markdown%20test/"/>
+    <url>/2026/09/19/My%20first%20blog%20for%20markdown%20test/</url>
+    
+    <content type="html"><![CDATA[<h1 id="一级标题"><a href="#一级标题" class="headerlink" title="一级标题"></a>一级标题</h1><h2 id="二级标题"><a href="#二级标题" class="headerlink" title="二级标题"></a>二级标题</h2><h3 id="三级标题"><a href="#三级标题" class="headerlink" title="三级标题"></a>三级标题</h3><h4 id="四级标题"><a href="#四级标题" class="headerlink" title="四级标题"></a>四级标题</h4><h5 id="五级标题"><a href="#五级标题" class="headerlink" title="五级标题"></a>五级标题</h5><h6 id="六级标题"><a href="#六级标题" class="headerlink" title="六级标题"></a>六级标题</h6><h1 id="title1"><a href="#title1" class="headerlink" title="title1"></a>title1</h1><h2 id="title2"><a href="#title2" class="headerlink" title="title2"></a>title2</h2><p>This is a test paragraph.</p><p>Second paragraph.</p><p>This is<br>a coherent<br>paragraph.</p><p>normal<strong>bold</strong>，<em>italic</em></p><blockquote><p>这是引用的一段话</p><blockquote><p>i wanna follow your road</p></blockquote></blockquote><blockquote><h2 id="块引用"><a href="#块引用" class="headerlink" title="块引用"></a>块引用</h2><ul><li>sxh</li><li>233<br><strong>sxh</strong><em>233</em></li></ul></blockquote><p>为什么无序列表的marker没有紧贴着文本</p><ol><li>first</li><li>second</li><li>third<ol><li>1</li><li>2</li></ol></li><li>fourth</li></ol><ul><li>first</li><li>second</li><li>third<br>  paragraph</li><li>fourth</li></ul><ol><li><p>open the file</p></li><li><p>Find the following code block on line 21:</p><pre><code class="hljs"> &lt;html&gt;     &lt;head&gt;       &lt;title&gt;test&lt;/title&gt;     &lt;/head&gt;</code></pre></li><li><p>Update the title to match the name of your website.</p></li></ol><p><strong>要在列表中插入代码块时，需要在要插入的列表下方空一行出来</strong></p>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  
+</search>
