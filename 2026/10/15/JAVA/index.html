@@ -27,7 +27,7 @@
 <meta property="og:description" content="Java API文档 第一章程序是计算机执行某些操作或解决某个问题而编写的一系列有序指令的集合95年是JAVA第一个版本，JAVA之父是高斯林 JAVA重要特点 JAVA是面向对象编程的 Object-Oriented Programming JAVA语言是健壮的（强类型） JAVA语言是跨平台性的（一个编译好的.class文件可以在多个操作系统上运行） JAVA语言是解释型的（编译后的代码，不能">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-10-15T07:10:08.000Z">
-<meta property="article:modified_time" content="2026-12-02T08:14:35.040Z">
+<meta property="article:modified_time" content="2026-12-14T14:00:23.299Z">
 <meta property="article:author" content="John Doe">
 <meta name="twitter:card" content="summary_large_image">
   
@@ -325,7 +325,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          20k 字
+          34k 字
         
       </span>
     
@@ -336,7 +336,7 @@
         
         
         
-          166 分钟
+          284 分钟
         
       </span>
     
@@ -472,7 +472,7 @@
 </ol>
 <h3 id="字符型"><a href="#字符型" class="headerlink" title="字符型"></a>字符型</h3><ol>
 <li>字符常量是用单引号括起来的单个字符</li>
-<li>Java中允许使用转义字符’&#39;来将其后的字符转变为特殊字符型常量，如制表符和换行符</li>
+<li>Java中允许使用转义字符<code>&#39;\&#39;</code>来将其后的字符转变为特殊字符型常量，如制表符和换行符</li>
 <li>在Java中，char本质上是一个整数</li>
 </ol>
 <h3 id="编码"><a href="#编码" class="headerlink" title="编码"></a>编码</h3><ol>
@@ -557,7 +557,7 @@
 <h3 id="三元运算符"><a href="#三元运算符" class="headerlink" title="三元运算符"></a>三元运算符</h3><p>基本语法： 条件表达式 ? 表达式1 : 表达式2;<br>条件表达式为true时，运算后的结果为表达式1，反之为表达式2<br>表达式1和表达式2要为可以赋给接收变量的类型</p>
 <h3 id="运算符优先级"><a href="#运算符优先级" class="headerlink" title="运算符优先级"></a>运算符优先级</h3><ol>
 <li>(), {}等</li>
-<li>单目运算符 ++ –</li>
+<li>单目运算符 <code>++</code> <code>--</code></li>
 <li>算术运算符</li>
 <li>位移运算符</li>
 <li>比较运算符</li>
@@ -804,7 +804,7 @@
 <li>访问构造器语法：this(参数列表);注意只能在构造器中使用(即只能在构造器中访问另一个构造器，且必须放在第一个语句)</li>
 <li>this不能在类定义的外部使用，只能在类定义的方法中使用</li>
 </ol>
-<h2 id="第七章"><a href="#第七章" class="headerlink" title="第七章"></a>第七章</h2><h3 id="IDEA快捷键"><a href="#IDEA快捷键" class="headerlink" title="IDEA快捷键"></a>IDEA快捷键</h3><p>ctrl + d 删除行<br>ctrl + alt + 下光标 向下复制行<br>alt + &#x2F; 补全代码<br>ctrl + &#x2F; 添加注释和取消注释<br>ctrl + alt + L 格式化代码<br>alt + insert 生成构造器等<br>ctrl + H 查看一个类的层级关系（光标要放到类上）<br>ctrl + B 可以定位到方法（光标要放到方法上）<br>自动分配变量名</p>
+<h2 id="第七章（面向对象编程（中级））"><a href="#第七章（面向对象编程（中级））" class="headerlink" title="第七章（面向对象编程（中级））"></a>第七章（面向对象编程（中级））</h2><h3 id="IDEA快捷键"><a href="#IDEA快捷键" class="headerlink" title="IDEA快捷键"></a>IDEA快捷键</h3><p>ctrl + d 删除行<br>ctrl + alt + 下光标 向下复制行<br>alt + &#x2F; 补全代码<br>ctrl + &#x2F; 添加注释和取消注释<br>ctrl + alt + L 格式化代码<br>alt + insert 生成构造器等<br>ctrl + H 查看一个类的层级关系（光标要放到类上）<br>ctrl + B 可以定位到方法（光标要放到方法上）<br>自动分配变量名</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash">// 在创建对象时在后面加一个.var并回车可以自动分配变量名<br>// new Scanner(System.<span class="hljs-keyword">in</span>).var + enter<br></code></pre></td></tr></table></figure>
 <h3 id="包"><a href="#包" class="headerlink" title="包"></a>包</h3><p>包的三大作用</p>
 <ol>
@@ -956,7 +956,7 @@
 </ol>
 <h3 id="断点调试"><a href="#断点调试" class="headerlink" title="断点调试"></a>断点调试</h3><p>重点：在断点调试过程中，是运行状态，是以对象的运行类型来执行的<br>F7 步入<br>F8 步过<br> Alt + F8<br> 步出  F9 执行到下一个断点</p>
 <h2 id="第八章"><a href="#第八章" class="headerlink" title="第八章"></a>第八章</h2><p>房屋出租系统</p>
-<h2 id="第九章"><a href="#第九章" class="headerlink" title="第九章"></a>第九章</h2><h3 id="类变量"><a href="#类变量" class="headerlink" title="类变量"></a>类变量</h3><p>类变量也叫静态变量，是该类的所有对象共享的变量<br>定义语法：<br>访问修饰符 static 数据类型 变量名; [推荐]<br>static 访问修饰符 数据类型 变量名;<br>细节</p>
+<h2 id="第九章（面向对象（高级））"><a href="#第九章（面向对象（高级））" class="headerlink" title="第九章（面向对象（高级））"></a>第九章（面向对象（高级））</h2><h3 id="类变量"><a href="#类变量" class="headerlink" title="类变量"></a>类变量</h3><p>类变量也叫静态变量，是该类的所有对象共享的变量<br>定义语法：<br>访问修饰符 static 数据类型 变量名; [推荐]<br>static 访问修饰符 数据类型 变量名;<br>细节</p>
 <ol>
 <li>当我们需要让某个类的所有对象都共享一个变量的时候，就可以考虑使用类变量（静态变量）</li>
 <li>类变量是该类的所有对象共享的，而实例变量是每个对象独享的</li>
@@ -1027,7 +1027,11 @@
 <ol>
 <li>构造器私有化</li>
 <li>定义一个static对象</li>
-<li>向外暴露一个静态的公共方法<br>二者比较：</li>
+<li>向外暴露一个静态的公共方法</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs bash">class Single02 &#123;<br>    // 将构造器私有化，防止直接new<br>    private <span class="hljs-function"><span class="hljs-title">Single02</span></span>() &#123;&#125;<br><br>    // 定义一个对象（该对象是静态的<br>    private static Single02 instance;<br><br>    // 提供一个public静态方法，可以返回instance<br>    public static Single02 <span class="hljs-function"><span class="hljs-title">getInstance</span></span>() &#123;<br>        <span class="hljs-keyword">if</span> (instance == null) &#123;<br>            instance = new Single02();<br>        &#125;<br>        <span class="hljs-built_in">return</span> instance;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>二者比较：</p>
+<ol>
 <li>二者最主要的区别在于创建对象的时机不同，饿汉式是在类加载就创建了对象实例，而懒汉式是在使用时创建</li>
 <li>饿汉式不存在线程安全问题，懒汉式存在线程安全问题</li>
 <li>饿汉式存在浪费资源的可能。懒汉式不存在这个问题</li>
@@ -1172,8 +1176,243 @@
 </li>
 <li>如果外部类和静态内部类的成员重名时，默认遵循就近原则，如果想访问外部类的成员，则可以使用（外部类名.成员名）去访问</li>
 </ol>
-<h2 id="第十章"><a href="#第十章" class="headerlink" title="第十章"></a>第十章</h2><p>枚举对应英文enumeration<br>枚举是一组常量的集合<br>枚举类属于一种特殊的类，里面只包含一组有限的特定的对象</p>
+<h2 id="第十章（枚举-注解）"><a href="#第十章（枚举-注解）" class="headerlink" title="第十章（枚举 注解）"></a>第十章（枚举 注解）</h2><h3 id="枚举"><a href="#枚举" class="headerlink" title="枚举"></a>枚举</h3><p>枚举对应英文enumeration<br>枚举是一组常量的集合<br>枚举类属于一种特殊的类，里面只包含一组有限的特定的对象<br>枚举的两种实现方式</p>
+<ol>
+<li>自定义类实现枚举</li>
+<li>使用enum关键字实现枚举</li>
+</ol>
+<h4 id="自定义实现枚举类"><a href="#自定义实现枚举类" class="headerlink" title="自定义实现枚举类"></a>自定义实现枚举类</h4><ol>
+<li>构造器私有化</li>
+<li>本类内部创建一组对象</li>
+<li>对外暴露对象（为对象添加public final static修饰）</li>
+<li>可以提供get方法，但不能提供set方法</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br></pre></td><td class="code"><pre><code class="hljs bash">class Season &#123;<br>    private String name;<br>    private String desc;<br><br>    private Season(String name, String desc) &#123;<br>        this.name = name;<br>        this.desc = desc;<br>    &#125;<br><br>    public static final Season SPRING = new Season(<span class="hljs-string">&quot;春天&quot;</span>, <span class="hljs-string">&quot;温暖&quot;</span>);<br>    public static final Season SUMMER = new Season(<span class="hljs-string">&quot;夏天&quot;</span>, <span class="hljs-string">&quot;炎热&quot;</span>);<br>    public static final Season AUTUMN = new Season(<span class="hljs-string">&quot;秋天&quot;</span>, <span class="hljs-string">&quot;凉爽&quot;</span>);<br>    public static final Season WINTER = new Season(<span class="hljs-string">&quot;冬天&quot;</span>, <span class="hljs-string">&quot;寒冷&quot;</span>);<br><br>    public String <span class="hljs-function"><span class="hljs-title">getName</span></span>() &#123;<br>        <span class="hljs-built_in">return</span> name;<br>    &#125;<br><br>    public String <span class="hljs-function"><span class="hljs-title">getDesc</span></span>() &#123;<br>        <span class="hljs-built_in">return</span> desc;<br>    &#125;<br><br>    @Override<br>    public String <span class="hljs-function"><span class="hljs-title">toString</span></span>() &#123;<br>        <span class="hljs-built_in">return</span> <span class="hljs-string">&quot;&#123;name = &quot;</span> +<br>                name + <span class="hljs-string">&quot;, &quot;</span> +<br>                <span class="hljs-string">&quot;desc = &quot;</span> +<br>                desc + <span class="hljs-string">&quot;&#125;&quot;</span>;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<h4 id="enum关键字实现枚举类"><a href="#enum关键字实现枚举类" class="headerlink" title="enum关键字实现枚举类"></a>enum关键字实现枚举类</h4><ol>
+<li>当我们使用enum关键字开发一个枚举类时，这个类默认是一个final类，而且默认继承Enum类</li>
+<li>将传统的public static final Seanson SPRING &#x3D; new Season(“春天”, “温暖”); 简化成SPRING(“春天”, “温暖”);</li>
+<li>如果使用无参构造器创建枚举对象，则可以省略小括号</li>
+<li>当有多个枚举对象时，使用逗号间隔，用分号结尾</li>
+<li>枚举对象必须放在枚举类的行首</li>
+</ol>
+<h4 id="Enum成员方法"><a href="#Enum成员方法" class="headerlink" title="Enum成员方法"></a>Enum成员方法</h4><ol>
+<li>name()，输出枚举对象的名字</li>
+<li>ordinal()，输出枚举对象的次序，从0开始编号</li>
+<li>values()，返回当前枚举类的所有常量</li>
+<li>valueOf(String name)，将输入的字符串name与枚举类中的常量名作比较，如果找到则返回一个枚举对象，如果没找到则报异常</li>
+<li>compareTo()，比较两个枚举常量的编号，会返回前一个常量的编号减去后一个常量的编号的整数值</li>
+</ol>
+<h4 id="枚举类补充细节"><a href="#枚举类补充细节" class="headerlink" title="枚举类补充细节"></a>枚举类补充细节</h4><ol>
+<li>使用enum关键字后，就不能再继承其他类了，因为enum会隐式继承Enum，而Java是单继承机制</li>
+<li>但仍然可以实现接口</li>
+</ol>
+<h3 id="增强for循环"><a href="#增强for循环" class="headerlink" title="增强for循环"></a>增强for循环</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs bash">int[] arr = &#123;1, 2, 3&#125;;<br><span class="hljs-keyword">for</span> (int x : arr) &#123;<br>    System.out.println(x);<br>&#125;<br></code></pre></td></tr></table></figure>
 
+<h3 id="注解"><a href="#注解" class="headerlink" title="注解"></a>注解</h3><ol>
+<li>注解（Annotation）也被称为元数据（Metadata），用于修饰解释包、类、方法、属性、构造器、局部变量等数据信息</li>
+<li>和注释一样，注解不影响程序运行逻辑，但注解可以被编译或运行，相当于嵌入在代码中的补充信息</li>
+<li>在JavaSE中，注解的使用目的比较简单，例如标记过时的功能，忽略警告等。在JavaEE中注解占据了更重要的位置，例如用来配置应用程序的任何切面，代替JavaEE旧版中所遗留的繁冗代码和XML配置等</li>
+</ol>
+<h4 id="基本的Annotation介绍"><a href="#基本的Annotation介绍" class="headerlink" title="基本的Annotation介绍"></a>基本的Annotation介绍</h4><p>使用注解时要在前面加上@符号，并把该注解当成一个修饰符使用，用于修饰它支持的程序元素<br>三个基本的Annotation：</p>
+<ol>
+<li>@Override：重写父类方法，该注解只能用于方法</li>
+<li>@Deprecated：用于表示某个程序元素（类，方法等）已过时</li>
+<li>@SuppressWarnings：抑制编译器警告</li>
+</ol>
+<h4 id="Override注解"><a href="#Override注解" class="headerlink" title="Override注解"></a>Override注解</h4><ol>
+<li>如果写了@Override，编译器就会去检查方法是否重写了父类的方法，如果没有构成重写，则编译不通过</li>
+<li>@Override只能修饰方法，不能修饰其他的类，包，属性等（这一点在源码中也有说明）</li>
+<li>@Target是修饰注解的注解，称为元注解<br>@Override的定义如下：</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs bash">@Target(ElementType.METHOD)<br>@Retention(RetentionPolicy.SOURCE)<br>public @interface Override &#123;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>补充说明：@interface不是interface，是注解类，是jdk5.0之后加入的</p>
+<h4 id="Deprecated注解"><a href="#Deprecated注解" class="headerlink" title="@Deprecated注解"></a>@Deprecated注解</h4><ol>
+<li>@Deprecated修饰某个元素，表示这个元素已过时</li>
+<li>可以修饰方法、类、字段、包、参数等等</li>
+<li>@Deprecated可以做到新旧版本的兼容与过渡<br>@Deprecated的定义如下：</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><code class="hljs bash">@Documented<br>@Retention(RetentionPolicy.RUNTIME)<br>@Target(value=&#123;CONSTRUCTOR, FIELD, LOCAL_VARIABLE, METHOD, PACKAGE, MODULE, PARAMETER, TYPE&#125;)<br>public @interface Deprecated &#123;<br>    /**<br>     * Returns the version <span class="hljs-keyword">in</span> <span class="hljs-built_in">which</span> the annotated element became deprecated.<br>     * The version string is <span class="hljs-keyword">in</span> the same format and namespace as the value of<br>     * the &#123;@code @since&#125; javadoc tag. The default value is the empty<br>     * string.<br>     *<br>     * @<span class="hljs-built_in">return</span> the version string<br>     * @since 9<br>     */<br>    String since() default <span class="hljs-string">&quot;&quot;</span>;<br><br>    /**<br>     * Indicates whether the annotated element is subject to removal <span class="hljs-keyword">in</span> a<br>     * future version. The default value is &#123;@code <span class="hljs-literal">false</span>&#125;.<br>     *<br>     * @<span class="hljs-built_in">return</span> whether the element is subject to removal<br>     * @since 9<br>     */<br>    boolean forRemoval() default <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<h4 id="SuppressWarnings注解"><a href="#SuppressWarnings注解" class="headerlink" title="@SuppressWarnings注解"></a>@SuppressWarnings注解</h4><p>@SuppressWarnings的定义：<br>&#x2F;&#x2F; Implicitly target all declaration contexts by omitting a @Target annotation<br>@Retention(RetentionPolicy.SOURCE)<br>public @interface SuppressWarnings {<br>    &#x2F;**<br>     * The set of warnings that are to be suppressed by the compiler in the<br>     * annotated element.  Duplicate names are permitted.  The second and<br>     * successive occurrences of a name are ignored.  The presence of<br>     * unrecognized warning names is <i>not</i> an error: Compilers must<br>     * ignore any warning names they do not recognize.  They are, however,<br>     * free to emit a warning if an annotation contains an unrecognized<br>     * warning name.<br>     * @return the set of warnings to be suppressed<br>     *&#x2F;<br>    String[] value();<br>}</p>
+<h3 id="元注解"><a href="#元注解" class="headerlink" title="元注解"></a>元注解</h3><p>元注解的种类：</p>
+<ol>
+<li>Retention 指定注解的作用范围，三种SOURCE,CLASS,RUNTIME</li>
+<li>Target 指定注解可以在哪些地方使用</li>
+<li>Documented 指定该注解是否会在javadoc中体现（定义为Documented的注解必须设置Retention值为RUNTIME）</li>
+<li>Inherited 子类会继承父类的注解</li>
+</ol>
+<h2 id="第十一章（异常）"><a href="#第十一章（异常）" class="headerlink" title="第十一章（异常）"></a>第十一章（异常）</h2><p>Java语言中，将程序执行中发生的不正常情况称为异常。语法错误和业务逻辑错误不算是异常<br>执行过程中所发生的异常事件可以分为两类：</p>
+<ol>
+<li>Error（错误）：JVM无法解决的严重问题。如JVM系统内部错误、资源耗尽等严重情况。比如StackOverflowError（栈溢出）和OOM（out of memory），Error是严重错误，程序会崩溃</li>
+<li>Exception：其他因编程错误或偶然的外在因素导致的一般性问题，可以使用针对性的代码进行处理。例如空指针访问，试图读取不存在的文件，网络连接中断等等。Exception分为两类，编译时异常和运行时异常</li>
+</ol>
+<p>异常体系图小结：</p>
+<ol>
+<li>异常分为两大类，运行时异常和编译异常</li>
+<li>运行时异常是未受检异常，编译器检查不出来，一般是指编程时的逻辑错误，是程序员应该避免其出现的异常。java.lang.RuntimeException类以及它的子类都是运行时异常</li>
+<li>对于运行时异常，可以不做处理，因为这类异常很普遍，若全处理可能会对程序的可读性和运行效率产生影响</li>
+<li>编译异常是受检异常，是编译器要求必须处理的异常</li>
+</ol>
+<h3 id="五大运行时异常"><a href="#五大运行时异常" class="headerlink" title="五大运行时异常"></a>五大运行时异常</h3><ol>
+<li>空指针异常：当应用程序试图在需要对象的地方使用null时，抛出该异常</li>
+<li>数学运算异常：当出现异常的运算条件时，抛出此异常。例如，一个整数除以零时，抛出此类的一个实例</li>
+<li>数组下标越界异常：用非法索引访问数组时抛出的异常</li>
+<li>类型转换异常（向下转型时，运行时检查对象的真实类型；如果它不是目标类型或其子类，就会抛出类型转换异常。）</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash">// B类,C类分别继承了A类<br><br>A a = new B(); // 向上转型，OK<br>B b = (B)a; // 向下转型，OK<br>C c = (C)a; // 对象a的真实类型是B，不能转型成C<br></code></pre></td></tr></table></figure>
+<ol start="5">
+<li>数字格式不正确异常：当应用程序试图将字符串转换成一种数值类型，但该字符串不能转换为适当格式时，抛出该异常（使用该异常可以确保输入的是满足条件的数字）</li>
+</ol>
+<h3 id="编译异常"><a href="#编译异常" class="headerlink" title="编译异常"></a>编译异常</h3><p>编译异常是指在编译期间，就必须处理的异常，否则代码不能通过编译</p>
+<h3 id="异常处理"><a href="#异常处理" class="headerlink" title="异常处理"></a>异常处理</h3><p>异常处理的方式：</p>
+<ol>
+<li>try-catch-finally：程序员在代码中捕获发生的异常，自行处理<br>try{<br>代码（可能有异常）<br>} catch(Exception e) {<br>当异常发生时，执行catch方法代码块中中的内容<br>} finally {<br>不管try代码块是否有异常都会执行finally代码块的内容，一般用来释放资源<br>}</li>
+<li>throws：将发生的异常抛出，交给调用者（方法）处理，最顶级的处理者是JVM</li>
+</ol>
+<h4 id="try-catch异常处理"><a href="#try-catch异常处理" class="headerlink" title="try-catch异常处理"></a>try-catch异常处理</h4><ol>
+<li>如果异常发生了，则异常发生后面的代码不会执行，直接进入catch块</li>
+<li>如果异常没有发生，则顺序执行try代码块，不会进入到catch</li>
+<li>如果希望不管是否发生异常，都执行某段代码（比如关闭连接，释放资源等）则使用finally代码块</li>
+<li>可以有多个catch语句，捕获不同的异常（进行不同的业务处理），要求父类异常在后，子类异常在前。如果发生异常，只会匹配一个catch</li>
+<li>可以进行try-finally配合使用，这种用法相当于没有捕获异常，因此程序会直接崩掉</li>
+</ol>
+<h4 id="throws异常处理"><a href="#throws异常处理" class="headerlink" title="throws异常处理"></a>throws异常处理</h4><ol>
+<li>如果一个方法中的语句执行时可能会生成某种异常，但是并不能确定如何处理这种异常，则此方法应该显示地声明抛出异常，表明该方法不对这些异常进行处理，而由该方法的调用者负责处理</li>
+<li>在方法声明中用throws语句可以声明抛出异常的列表（意思就是可以同时抛出多种异常），throws后面的异常类型可以是方法中产生的异常类型，也可以是它的父类</li>
+<li>对于编译异常，程序中必须处理，比如try-catch或者throws</li>
+<li>对于运行时异常，程序中如果没有处理，默认就是throws的方式处理</li>
+<li>子类重写父类的方法时，对抛出的异常作如下规定：子类重写的方法，所抛出的异常类型要么和父类抛出的异常一致，要么为父类抛出的异常类型的子类型</li>
+<li>在throws过程中，如果有方法try-catch，就相当于处理异常，就可以不必throws</li>
+</ol>
+<h3 id="自定义异常"><a href="#自定义异常" class="headerlink" title="自定义异常"></a>自定义异常</h3><p>当程序中出现了某些“错误”，但该错误信息没有在Throwable子类中描述处理，这个时候可以自己设计异常类，用于描述该错误信息</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs bash">package com.hspedu.customexception_;<br><br>public class CustomException01 &#123;<br>    public static void main(String[] args) &#123;<br>        int a = 180;<br>        <span class="hljs-keyword">if</span> (!(a &gt;= 18 &amp;&amp; a &lt;= 120)) &#123;<br>            throw new AgeException(<span class="hljs-string">&quot;请输入正确的年龄范围&quot;</span>);<br>        &#125;<br>        System.out.println(<span class="hljs-string">&quot;年龄范围正确&quot;</span>);<br><br><br>    &#125;<br>&#125;<br><br>class AgeException extends RuntimeException &#123;<br>    public AgeException(String message) &#123;<br>        super(message);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<h3 id="throw-VS-throws"><a href="#throw-VS-throws" class="headerlink" title="throw VS throws"></a>throw VS throws</h3><table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">意义</th>
+<th align="left">位置</th>
+<th align="left">后面跟的东西</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">throw</td>
+<td align="left">手动生成异常对象的关键字</td>
+<td align="left">方法体中</td>
+<td align="left">异常对象</td>
+</tr>
+<tr>
+<td align="left">throws</td>
+<td align="left">异常处理的一种方式</td>
+<td align="left">方法声明中</td>
+<td align="left">异常类型</td>
+</tr>
+</tbody></table>
+<h2 id="第十二章（常用类）"><a href="#第十二章（常用类）" class="headerlink" title="第十二章（常用类）"></a>第十二章（常用类）</h2><h3 id="包装类（Wrapper）"><a href="#包装类（Wrapper）" class="headerlink" title="包装类（Wrapper）"></a>包装类（Wrapper）</h3><p>针对八种基本数据类型有相应的引用类型——包装类<br>Boolean Character Byte Short Integer Long Float Double（除了前两个均继承自Number类）</p>
+<h4 id="包装类和基本数据类型的转换："><a href="#包装类和基本数据类型的转换：" class="headerlink" title="包装类和基本数据类型的转换："></a>包装类和基本数据类型的转换：</h4><ol>
+<li>装箱：基本类型 -&gt; 包装类；拆箱：包装类 -&gt; 基本类型</li>
+<li>jdk5之前的手动装拆箱：</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash">// 手动装箱<br>int i = 10;<br>Integer i1 = new Integer(i); // 第一种方法<br>Integer i2 = Integer.valueOf(i); // 第二种方法<br><br>// 手动拆箱<br>Integer <span class="hljs-built_in">integer</span> = new Integer(99);<br>int j = integer.intValue();<br></code></pre></td></tr></table></figure>
+<ol start="3">
+<li>jdk5之后的自动装拆箱</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs bash">// 自动装箱<br>int i = 10;<br>Integer <span class="hljs-built_in">integer</span> = i; // 底层调用的是Integer.valueOf()方法<br><br>// 自动拆箱<br>Integer integer1 = new Integer(99);<br>int i1 = integer1; // 底层调用的是integer1.intValue()方法<br></code></pre></td></tr></table></figure>
+
+<h4 id="包装类和String类型的相互转换"><a href="#包装类和String类型的相互转换" class="headerlink" title="包装类和String类型的相互转换"></a>包装类和String类型的相互转换</h4><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><code class="hljs bash">// 包装类 -&gt; String类型<br>Integer i = 10;<br>// 方式1：<br>String str1 = i.toString();<br>// 方式2：<br>String str2 = String.valueOf(i);<br>// 方式3：<br>String str3 = i + <span class="hljs-string">&quot;&quot;</span>;<br><br><br>// String类型 -&gt; 包装类<br>// 方式1：<br>int i1 = Integer.parseInt(str1);<br>// 方式2：<br>int i3 = Integer.valueOf(str1);<br>// 方式3：<br>int i2 = new Integer(str1);<br></code></pre></td></tr></table></figure>
+
+<h3 id="三元运算符是一个整体"><a href="#三元运算符是一个整体" class="headerlink" title="三元运算符是一个整体"></a>三元运算符是一个整体</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">Object object1;<br>object1 = <span class="hljs-literal">true</span> ? new Integer(1) : new Double(2.0);<br>System.out.println(object1);<br></code></pre></td></tr></table></figure>
+<p>这个的输出结果是1.0，因为三元运算符是一个整体，精度会找里面最大的（double）</p>
+<h3 id="运算符"><a href="#运算符" class="headerlink" title="&#x3D;&#x3D;运算符"></a>&#x3D;&#x3D;运算符</h3><p>在 Java 中，&#x3D;&#x3D; 的两个操作数中只要有一个是基本数据类型，就会发生拆箱&#x2F;数值提升，然后比较的是值是否相等；如果两个都是引用类型，则比较的是引用地址</p>
+<h3 id="String类"><a href="#String类" class="headerlink" title="String类"></a>String类</h3><ol>
+<li>String对象用于保存字符串，也就是一组字符序列</li>
+<li>字符串常量对象是用双引号括起的字符序列</li>
+<li>字符串的字符使用Unicode字符编码，一个字符占两个字节</li>
+<li>String是一个final类，代表不可变的字符序列</li>
+<li>字符串是不可变的，一个字符串对象一旦被分配，其内容是不可变的</li>
+</ol>
+<h4 id="两种创建String对象的区别"><a href="#两种创建String对象的区别" class="headerlink" title="两种创建String对象的区别"></a>两种创建String对象的区别</h4><ol>
+<li>方式一：直接赋值String s &#x3D; “hsp”;<br>先从常量池查看是否有”hsp”数据空间，如果有，直接指向；如果没有，则先创建，再指向。s最终指向的是常量池里的空间地址</li>
+<li>方式二：调用构造器 String s2 &#x3D; new String(“hsp”);<br>先在堆中创建空间，里面有value属性（private final），value指向常量池的”hsp”空间。如果常量池里没有，则先创建，value再指向。s最终指向的是堆中的空间地址</li>
+</ol>
+<h4 id="String常用方法"><a href="#String常用方法" class="headerlink" title="String常用方法"></a>String常用方法</h4><ol>
+<li>equals 判断内容是否相等（区分大小写）</li>
+<li>equalsIgnoreCase 忽略大小写判断内容是否相等</li>
+<li>length 获取字符的个数</li>
+<li>indexOf 获取字符在字符串中第一次出现的索引，如果找不到则返回-1</li>
+<li>lastIndexOf 获取字符在字符串中最后一次出现的索引，如果找不到则返回-1</li>
+<li>substring</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">String str = <span class="hljs-string">&quot;hello,张三&quot;</span>;<br>System.out.println(str.substring(6)); //张三（从索引6开始截取后面所有的内容）<br>System.out.println(str.substring(0, 5)); // hello（从索引0开始截取（5 - 0）个字符）<br></code></pre></td></tr></table></figure>
+<ol start="7">
+<li>trim 去前后空格</li>
+<li>charAt 获取某索引处的字符，注意不能使用str[index]这种方式</li>
+<li>toUpperCase 大写 toLowerCase 小写</li>
+<li>concat 拼接字符串</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash">String str = <span class="hljs-string">&quot;hello,张三&quot;</span>;<br>String str2 = <span class="hljs-string">&quot;   123  &quot;</span>;<br>String str3 = <span class="hljs-string">&quot;str3&quot;</span>;<br>str3 = str3.concat(str).concat(str2);<br>System.out.println(str3); // str3hello,张三   123<br></code></pre></td></tr></table></figure>
+<ol start="11">
+<li>replace 替换字符串中的字符</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">String str = <span class="hljs-string">&quot;hello,张三张三&quot;</span>;<br>str = str.replace(<span class="hljs-string">&quot;张三&quot;</span>, <span class="hljs-string">&quot;李四&quot;</span>);<br>System.out.println(str); // hello,李四李四<br></code></pre></td></tr></table></figure>
+<ol start="12">
+<li>split 对于某些字符，我们需要转义，比如<code>\</code>,<code>\\</code>,<code>|</code>等</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs bash">String poem = <span class="hljs-string">&quot;锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦&quot;</span>;<br>String[] splits = poem.split(<span class="hljs-string">&quot;，&quot;</span>);<br><span class="hljs-keyword">for</span> (int i = 0; i &lt; splits.length; i++) &#123;<br>    System.out.println(splits[i]);<br>&#125;<br><br>String poem = <span class="hljs-string">&quot;锄禾日当午|汗滴禾下土|谁知盘中餐|粒粒皆辛苦&quot;</span>;<br>String[] splits = poem.split(<span class="hljs-string">&quot;\\|&quot;</span>); // |需要\转义，但\本身需要\转义，所以需要两个\<br><span class="hljs-keyword">for</span> (int i = 0; i &lt; splits.length; i++) &#123;<br>    System.out.println(splits[i]);<br>&#125;<br></code></pre></td></tr></table></figure>
+<ol start="13">
+<li>toCharArray 转换成字符数组</li>
+<li>compareTo 依次对比s1和s2各个字符的值，如果发现不同则用s1该处的字符（题目中索引为1）减去s2中索引相同的字符</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs bash">String s1 = <span class="hljs-string">&quot;jcck&quot;</span>;<br>String s2 = <span class="hljs-string">&quot;jack&quot;</span>;<br>System.out.println(s1.compareTo(s2)); // 2 <span class="hljs-string">&#x27;c&#x27;</span> - <span class="hljs-string">&#x27;a&#x27;</span>的值<br><br>String s3 = <span class="hljs-string">&quot;jac&quot;</span>;<br>String s4 = <span class="hljs-string">&quot;jack&quot;</span>;<br>System.out.println(s1.compareTo(s2)); // -1 s3.length() - s4.length()的值<br><br>String s5 = <span class="hljs-string">&quot;jacka&quot;</span>;<br>String s6 = <span class="hljs-string">&quot;jack&quot;</span>;<br>System.out.println(s1.compareTo(s2)); // 1 s3.length() - s4.length()的值<br></code></pre></td></tr></table></figure>
+<ol start="15">
+<li>format 格式字符串<br>常见占位符有 %s 字符串 %d 整型 %.2f 保留两位小数的浮点型 %c 字符</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs bash">String name = <span class="hljs-string">&quot;john&quot;</span>;<br>int age = 10;<br>double score = 88.6;<br>char gender = <span class="hljs-string">&#x27;男&#x27;</span>;<br>String formatStr = <span class="hljs-string">&quot;我的姓名是%s，年龄是%d，成绩是%.2f，性别是%c&quot;</span>;<br>String info = String.format(formatStr, name, age, score, gender);<br>System.out.println(info);<br></code></pre></td></tr></table></figure>
+<h4 id="字符串的特性"><a href="#字符串的特性" class="headerlink" title="字符串的特性"></a>字符串的特性</h4><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">String a = <span class="hljs-string">&quot;hello&quot;</span>;<br>String b = <span class="hljs-string">&quot;abc&quot;</span>;<br>String c = a + b;<br></code></pre></td></tr></table></figure>
+<ol>
+<li>创建一个StringBuilder对象sb</li>
+<li>执行sb.append(“hello”)，再执行sb.append(“abc”)</li>
+<li>调用sb.toString，return了一个new String() 即String c &#x3D; sb.toString();</li>
+<li>最后其实是c指向堆中的一个对象</li>
+</ol>
+<h3 id="StringBuffer类"><a href="#StringBuffer类" class="headerlink" title="StringBuffer类"></a>StringBuffer类</h3><ol>
+<li>StringBuffer代表可变的字符序列，可以对字符串内容进行增删</li>
+<li>很多方法与String相同，但StringBuffer是可变长度的</li>
+<li>StringBuffer是一个容器</li>
+</ol>
+<h4 id="String-VS-StringBuffer"><a href="#String-VS-StringBuffer" class="headerlink" title="String VS StringBuffer"></a>String VS StringBuffer</h4><ol>
+<li>String保存的是字符串常量，里面的值不能更改，每次String类的更新实际上就是更改地址，效率较低</li>
+<li>StringBuffer保存的是字符串变量，里面的值可以更改，每次StringBuffer的更新实际上可以更新内容，不用每次更新地址，效率较高</li>
+</ol>
+<h4 id="String和StringBuffer相互转换"><a href="#String和StringBuffer相互转换" class="headerlink" title="String和StringBuffer相互转换"></a>String和StringBuffer相互转换</h4><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><code class="hljs bash">// String -&gt; StringBuffer<br>String s = <span class="hljs-string">&quot;hello&quot;</span>;<br>// 方式1：<br>StringBuffer b1 = new StringBuffer(s); // 创建一个大小为21的byte[]（即字符串长度+16）<br><br>// 方式2：<br>StringBuffer b2 = new StringBuffer(); // 创建一个大小为16的byte[]，用于存放字符内容（不<br>b2.append(s);                         // 放入任何参数的构造器）<br><br><br>// StringBuffer -&gt; String<br>// 方式1：<br>String s2 = b1.toString();<br><br>// 方式2：<br>String s3 = new String(b1);<br></code></pre></td></tr></table></figure>
+
+<h4 id="append的方法和StringBulider构造器的区别"><a href="#append的方法和StringBulider构造器的区别" class="headerlink" title="append的方法和StringBulider构造器的区别"></a>append的方法和StringBulider构造器的区别</h4><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash">String s = null;<br>StringBuffer buffer = new StringBuffer();<br>buffer.append(s);<br>System.out.println(buffer.length());<br>System.out.println(buffer);  // 1-5行的代码不会报错，此时buffer内相当于存储了<span class="hljs-string">&quot;null&quot;</span>字符串<br><br>StringBuffer buffer1 = new StringBuffer(s); // 空指针异常<br>System.out.println(buffer1);<br></code></pre></td></tr></table></figure>
+
+<h3 id="StringBuilder类"><a href="#StringBuilder类" class="headerlink" title="StringBuilder类"></a>StringBuilder类</h3><ol>
+<li>一个可变的字符序列，此类提供一个与StringBuffer兼容的API，但不保证同步。该类被设计用作StringBuffer的一个简易替换，用在字符串缓冲区被单个线程使用的时候。如果可能，建议优先采用该类，因为在大多数实现中，它比StringBuffer要快</li>
+<li>在StringBuilder上的主要操作是apppend和insert方法，可重载这些方法，以接受任意类型的数据</li>
+<li>StringBuilder的方法，没有做互斥的处理，即没有synchronized关键字，因此要在单线程的情况下使用StringBuilder</li>
+</ol>
+<h3 id="String-StringBuffer和StringBuilder"><a href="#String-StringBuffer和StringBuilder" class="headerlink" title="String StringBuffer和StringBuilder"></a>String StringBuffer和StringBuilder</h3><ol>
+<li>String：不可变字符序列，效率低，但是复用率高</li>
+<li>StringBuffer：可变字符序列，效率较高，线程安全</li>
+<li>StringBuilder：可变字符序列，效率最高，线程不安全</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br></pre></td><td class="code"><pre><code class="hljs bash">package com.hspedu.wrapper_;<br><br>public class StringStringBufferStringBuilder &#123;<br>    public static void main(String[] args) &#123;<br>        long startTime = 0L;<br>        long endTime = 0L;<br><br>        String text = <span class="hljs-string">&quot;&quot;</span>;<br>        StringBuffer buffer = new StringBuffer(<span class="hljs-string">&quot;&quot;</span>);<br>        StringBuilder builder = new StringBuilder(<span class="hljs-string">&quot;&quot;</span>);<br><br>        startTime = System.currentTimeMillis();<br>        <span class="hljs-keyword">for</span> (int i = 0; i &lt; 80000; i++) &#123;<br>            buffer.append(String.valueOf(i));<br>        &#125;<br>        endTime = System.currentTimeMillis();<br>        System.out.println(<span class="hljs-string">&quot;StringBuffer的执行时间：&quot;</span> + (endTime - startTime));<br><br>        startTime = System.currentTimeMillis();<br>        <span class="hljs-keyword">for</span> (int i = 0; i &lt; 80000; i++) &#123;<br>            builder.append(String.valueOf(i));<br>        &#125;<br>        endTime = System.currentTimeMillis();<br>        System.out.println(<span class="hljs-string">&quot;StringBuilder的执行时间：&quot;</span> + (endTime - startTime));<br><br>        startTime = System.currentTimeMillis();<br>        <span class="hljs-keyword">for</span> (int i = 0; i &lt; 80000; i++) &#123;<br>            text = text + i;<br>        &#125;<br>        endTime = System.currentTimeMillis();<br>        System.out.println(<span class="hljs-string">&quot;String的执行时间：&quot;</span> + (endTime - startTime));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>在本机上运行三次得到的平均运行时间分别是StringBuffer7.7ms，StringBuilder3.3ms，String1968ms</p>
+<p>使用原则：</p>
+<ol>
+<li>如果字符串存在大量的修改操作，一般使用StringBuffer或StringBuilder</li>
+<li>如果字符串存在大量的修改操作，并在单线程的情况，使用StringBuilder</li>
+<li>如果字符串存在大量的修改操作，并在多线程的情况，使用StringBuffer</li>
+<li>如果我们的字符串很少修改，被多个对象引用，使用String，比如配置信息等</li>
+</ol>
+<h3 id="Math类"><a href="#Math类" class="headerlink" title="Math类"></a>Math类</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br></pre></td><td class="code"><pre><code class="hljs bash">package com.hspedu.math_;<br><br>public class Math01 &#123;<br>    public static void main(String[] args) &#123;<br>        // 1. abs绝对值<br>        int abs = Math.abs(-9);<br>        System.out.println(abs); // 9<br><br>        // 2. pow求幂<br>        double pow = Math.pow(2, 4);<br>        System.out.println(pow); // 16.0<br><br>        // 3. ceil向上取整，返回&gt;=该整数的最小整数<br>        double ceil = Math.ceil(-3.001);<br>        System.out.println(ceil); // -3.0<br><br>        // 4. floor向下取整，返回&lt;=该整数的最大整数<br>        double floor = Math.floor(-4.999);<br>        System.out.println(floor); // -5.0<br><br>        // 5. round四舍五入 底层是Math.floor(该参数 + 0.5)<br>        long round = Math.round(-5.5);<br>        System.out.println(round); // -5<br><br>        // 6. sqrt求开方<br>        double sqrt = Math.sqrt(9);<br>        System.out.println(sqrt); // 3.0<br><br>        // 7. random求随机数，0 &lt;= Math.random() &lt; 1<br>        // 实际应用：获取a - b之间的一个随机整数x，要求 a &lt;= x &lt;= b<br>        int a = 2, b = 7;<br>        int num = (int)(Math.random() * (b - a + 1) + a); // Math.random() * (b - a + 1)的取值范围是[0, 6)<br><br>        // 8. max求两个数的最大值，min求两个数的最小值<br>        System.out.println(Math.max(4, 9)); // 9<br>        System.out.println(Math.min(4, 9)); // 4<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<h3 id="Arrays类"><a href="#Arrays类" class="headerlink" title="Arrays类"></a>Arrays类</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br></pre></td><td class="code"><pre><code class="hljs bash">package com.hspedu.array_;<br><br>import java.util.Arrays;<br>import java.util.Comparator;<br><br>public class Arrays01 &#123;<br>    public static void main(String[] args) &#123;<br>        // 1. toString返回数组的字符串形式<br>        Integer[] ints = &#123;1, 2, 3&#125;;<br>        System.out.println(Arrays.toString(ints));<br><br>        // 2. <span class="hljs-built_in">sort</span>排序（自然排序和定制排序）<br>        Integer[] arr1 = &#123;1, -1, 7, 0, 89&#125;;<br>        Arrays.<span class="hljs-built_in">sort</span>(arr1); // 冒泡排序<br>        System.out.println(Arrays.toString(arr1));<br>        // 可以通过传入一个接口 Comparator 进行定制排序<br>        // 需要传入两个参数（1）需排序的数组（2）匿名内部类<br>        Integer[] arr2 = &#123;1, -1, 7, 0, 89&#125;;<br>        Arrays.<span class="hljs-built_in">sort</span>(arr2, new <span class="hljs-function"><span class="hljs-title">Comparator</span></span>() &#123;<br>            @Override<br>            public int compare(Object o1, Object o2) &#123;<br>                Integer i1 = (Integer) o1;<br>                Integer i2 = (Integer) o2;<br>                <span class="hljs-built_in">return</span> i2 - i1; // i1 - i2（冒泡排序）<br>                                // i2 - i1（反向冒泡排序）<br>            &#125;<br>        &#125;);<br>        System.out.println(Arrays.toString(arr2));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>定制排序</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br></pre></td><td class="code"><pre><code class="hljs bash">package com.hspedu.array_;<br><br>import java.util.Arrays;<br>import java.util.Comparator;<br><br>public class ArraysSortCustom &#123;<br>    public static void main(String[] args) &#123;<br>        int[] arr = &#123;1, -1, 8, 0, 20&#125;;  <br>        bubble2(arr, new <span class="hljs-function"><span class="hljs-title">Comparator</span></span>() &#123;<br>            @Override<br>            public int compare(Object o1, Object o2) &#123;<br>                int i1 = (Integer) o1;<br>                int i2 = (Integer) o2;<br>                <span class="hljs-built_in">return</span> i2 - i1;<br>            &#125;<br>        &#125;);<br>        System.out.println(Arrays.toString(arr));<br>    &#125;<br><br>    public static void bubble2(int[] arr, Comparator c) &#123;<br>        int temp = 0;<br>        <span class="hljs-keyword">for</span> (int i = 1; i &lt; arr.length; i++) &#123;<br>            <span class="hljs-keyword">for</span> (int j = 0; j &lt; arr.length - i; j++) &#123;<br>                <span class="hljs-keyword">if</span> (c.compare(arr[j], arr[j + 1]) &gt; 0) &#123;<br>                    temp = arr[j];<br>                    arr[j] = arr[j + 1];<br>                    arr[j + 1] = temp;<br>                &#125;<br>            &#125;<br>        &#125;<br>    &#125;<br>&#125;<br><br></code></pre></td></tr></table></figure>
+
+<h3 id="System类"><a href="#System类" class="headerlink" title="System类"></a>System类</h3>
                 
               </div>
             
